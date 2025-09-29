@@ -1,0 +1,192 @@
+/* Hide browser default password reveal icon */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none !important;
+}
+
+input[type="password"]::-webkit-credentials-auto-fill-button,
+input[type="password"]::-webkit-input-decoration {
+  display: none !important;
+}
+
+.auth-container {
+  width: 350px;
+  margin: 40px auto;
+  padding: 32px 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: normal;
+  color: #333;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.auth-container label {
+  display: block;
+  text-align: left;
+  margin: 12px 0 4px 2px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.auth-container input {
+  width: 92%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 17px;
+}
+
+.password-field {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.password-field input {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.toggle-password {
+  font-family: inherit !important;
+  content: none !important;
+  position: absolute;
+  right: 15px;
+  top: 23px;
+  transform: translateY(-50%);
+  background: none !important;
+  border: none;
+  color: #667eea;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+.btn-primary {
+  width: 100%;
+  background: #4d7cff;
+  color: #fff;
+  border: none;
+  padding: 12px 0;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin: 16px 0 8px 0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-primary:hover {
+  background: #3456b3;
+}
+
+.or {
+  margin: 12px 0 8px 0;
+  color: #a9a9a9;
+  font-size: 17px;
+}
+
+.btn-google {
+  width: 100%;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 10px 0;
+  border-radius: 4px;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-google img {
+  width: 22px;
+  height: 22px;
+}
+
+.auth-links {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  margin-top: 8px;
+}
+
+.auth-links a {
+  color: #4d7cff;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.auth-links a:hover {
+  text-decoration: underline;
+}
+
+.error-msg {
+  color: #d32f2f;
+  background: #ffeaea;
+  border: 1px solid #f5c6cb;
+  padding: 8px;
+  border-radius: 4px;
+  margin: 8px 0;
+  font-size: 0.98rem;
+}
+
+.success-msg {
+  color: #388e3c;
+  background: #eaffea;
+  border: 1px solid #b2dfdb;
+  padding: 8px;
+  border-radius: 4px;
+  margin: 8px 0;
+  font-size: 0.98rem;
+}
+
+/* Remember me row */
+.auth-remember {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 92%;
+  margin: px auto 10px auto;
+  text-align: left;
+}
+
+.auth-remember input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #4d7cff;
+  margin: 0;
+  cursor: pointer;
+
+}
+
+.auth-remember-label {
+  display: inline;
+  margin: 0;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  user-select: none;
+  line-height: 10px;
+  position: relative;
+  top: -1px;
+  bottom: 25px;
+  left: 0;
+}

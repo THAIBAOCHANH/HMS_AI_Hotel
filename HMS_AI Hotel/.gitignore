@@ -1,0 +1,16 @@
+# Bỏ node_modules của cả client và server
+client/node_modules/
+server/node_modules/
+
+# Bỏ thư mục build (có thể build lại)
+client/build/
+
+# Bỏ file log
+*.log
+
+# Bỏ thư mục uploads nếu chỉ chứa file tạm / user upload
+server/uploads/
+
+# Hệ thống
+.DS_Store
+Thumbs.db
